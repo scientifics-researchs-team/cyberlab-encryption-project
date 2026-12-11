@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student presentation about encryption and authentication in cybersecurity.">
+  <title>Encryption & Authentication | Cybersecurity Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-grid"></div>
+  <header class="topbar">
+    <div class="team-brand">
+  <div class="team-name">SCIENTIFIC RESEARCH TEAM</div>
+  <a class="brand" href="#home">
+    <span class="brand-icon">⌘</span> CYBER<span>LAB</span>
+  </a>
+</div>
+   
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home" class="active">Home</a>
+      <a href="#encryption">Encryption</a>
+      <a href="#authentication">Authentication</a>
+      <a href="#demo">Live Demo</a>
+      <a href="#team">Our Team</a>
+    </nav>
+    <a class="nav-cta" href="#demo">Explore Demo <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span>CYBERSECURITY PROJECT · 2026–2027 </div>
+        <h1>ENCRYPTION <span class="amp">&</span><br><span class="gradient-text">AUTHENTICATION</span></h1>
+        <p class="hero-lead">Protecting information. Verifying identity. Building trust in a digital world.</p>
+        <p class="hero-desc">Discover how encryption keeps data private and how authentication helps make sure people are who they claim to be.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#encryption">Start Exploring <span>→</span></a>
+          <a class="button secondary" href="#team">Meet the Team</a>
+        </div>
+        <div class="hero-note"><span class="lock">▣</span> LEARN · EXPLORE · STAY SECURE</div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of a digital security shield">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="orbit-dot dot-one"></div><div class="orbit-dot dot-two"></div>
+        <div class="shield"><div class="shield-inner"><span class="shield-check">✓</span><span class="shield-caption">SECURE</span></div></div>
+        <div class="float-card card-encrypt"><span class="mini-icon blue">⌁</span><span><b>ENCRYPTION</b><small>Data protection</small></span><i>●</i></div>
+        <div class="float-card card-auth"><span class="mini-icon green">✓</span><span><b>AUTHENTICATION</b><small>Identity check</small></span><i>●</i></div>
+        <div class="code-chip">01001000 01101001</div>
+      </div>
+      <div class="hero-bottom"><span>01 / INTRODUCTION</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="section intro-section" id="encryption">
+      <div class="section-label">01 — THE BASICS</div>
+      <div class="section-heading">
+        <div><h2>What is <span class="gradient-text">Encryption?</span></h2><p>Turning readable information into protected data.</p></div>
+        <div class="section-number">01</div>
+      </div>
+      <div class="definition-card">
+        <div class="definition-icon">⌁</div>
+        <div><h3>Encryption</h3><p>Encryption is the process of converting readable information, called <b>plaintext</b>, into an unreadable form, called <b>ciphertext</b>, using an algorithm and a key. The data can be read again by decrypting it with the correct key.</p></div>
+      </div>
+      <div class="process">
+        <div class="process-step"><span class="step-number">01</span><div class="process-icon">✉</div><h4>Plaintext</h4><p>The original readable message.</p><code>HELLO</code></div>
+        <div class="process-arrow">→</div>
+        <div class="process-step highlight"><span class="step-number">02</span><div class="process-icon">⌁</div><h4>Encryption</h4><p>An algorithm uses a key to transform data.</p><code>🔑 + ALGORITHM</code></div>
+        <div class="process-arrow">→</div>
+        <div class="process-step"><span class="step-number">03</span><div class="process-icon">▧</div><h4>Ciphertext</h4><p>The protected, unreadable result.</p><code>KHOOR*</code></div>
+      </div>
+      <p class="small-note">*Illustrative Caesar-cipher example: shifting each letter three places changes HELLO to KHOOR.</p>
+      <div class="types-grid">
+        <article class="type-card">
+          <div class="type-top"><span class="type-icon">↔</span><span class="tag">ONE SHARED KEY</span></div>
+          <h3>Symmetric Encryption</h3>
+          <p>Uses the same secret key to encrypt and decrypt data. Both sides must keep the key safe.</p>
+          <div class="key-visual"><span>Sender</span><b>🔑</b><span>Receiver</span></div>
+          <div class="example-line"><b>Example:</b> AES (Advanced Encryption Standard)</div>
+        </article>
+        <article class="type-card">
+          <div class="type-top"><span class="type-icon green-text">⟷</span><span class="tag green-tag">KEY PAIR</span></div>
+          <h3>Asymmetric Encryption</h3>
+          <p>Uses two mathematically related keys: a public key and a private key. They have different roles.</p>
+          <div class="key-visual dual"><span>Public key</span><b>🔓</b><span>Private key</span><b>🔐</b></div>
+          <div class="example-line"><b>Example:</b> RSA</div>
+        </article>
+      </div>
+      <div class="key-explainer">
+        <div><span class="key-symbol public">↗</span><h4>Public Key</h4><p>Can be shared with others. In a common public-key encryption setup, it can encrypt data intended for the key owner.</p></div>
+        <div><span class="key-symbol private">⌑</span><h4>Private Key</h4><p>Must be kept secret. The matching private key can decrypt data encrypted for its owner.</p></div>
+      </div>
+    </section>
+
+    <section class="section auth-section" id="authentication">
+      <div class="section-label">02 — VERIFYING IDENTITY</div>
+      <div class="section-heading">
+        <div><h2>What is <span class="green-text">Authentication?</span></h2><p>Checking that a user is really who they claim to be.</p></div>
+        <div class="section-number">02</div>
+      </div>
+      <div class="auth-layout">
+        <div class="auth-copy"><div class="definition-icon green-bg">✓</div><h3>Authentication</h3><p>Authentication is the process of verifying the identity of a person, device, or system before allowing access to an account or resource.</p><div class="callout"><b>Think of it like a school ID:</b><br>The ID helps confirm that a person is a member of the school before entering a restricted area.</div></div>
+        <div class="auth-methods">
+          <article><span class="method-icon">🔑</span><div><h4>Something you know</h4><p>A password or PIN.</p></div></article>
+          <article><span class="method-icon">📱</span><div><h4>Something you have</h4><p>A trusted phone or security key.</p></div></article>
+          <article><span class="method-icon">👆</span><div><h4>Something you are</h4><p>A fingerprint or face recognition.</p></div></article>
+        </div>
+      </div>
+      <div class="mfa-card"><div class="mfa-badge">MFA</div><div><h3>Multi-Factor Authentication (MFA)</h3><p>MFA adds extra layers of identity verification. For example, an account may require a password and a one-time code from a trusted device.</p></div><div class="mfa-visual"><span>🔑</span><b>+</b><span>📱</span><b>=</b><span class="verified">✓</span></div></div>
+    </section>
+
+    <section class="section compare-section" id="difference">
+      <div class="section-label">03 — TWO IMPORTANT IDEAS</div>
+      <div class="section-heading"><div><h2>Encryption vs <span class="gradient-text">Authentication</span></h2><p>They solve different security problems — and often work together.</p></div><div class="section-number">03</div></div>
+      <div class="comparison">
+        <div class="compare-col"><span class="compare-symbol blue-bg">⌁</span><h3>Encryption</h3><p class="question">“Can someone read this data?”</p><p>Protects the confidentiality of information by making it unreadable without the right key.</p><span class="goal">MAIN GOAL: PRIVACY</span></div>
+        <div class="compare-divider"><span>VS</span></div>
+        <div class="compare-col"><span class="compare-symbol green-bg">✓</span><h3>Authentication</h3><p class="question">“Are you really who you say you are?”</p><p>Verifies identity before access is granted to an account, device, or service.</p><span class="goal green-goal">MAIN GOAL: IDENTITY</span></div>
+      </div>
+    </section>
+
+    <section class="section demo-section" id="demo">
+      <div class="section-label">04 — TRY IT YOURSELF</div>
+      <div class="section-heading"><div><h2>Interactive <span class="gradient-text">Demo</span></h2><p>Explore a simple learning example of how a cipher transforms text.</p></div><div class="section-number">04</div></div>
+      <div class="demo-card">
+        <div class="demo-header"><span><i></i> CAESAR CIPHER PLAYGROUND</span><span class="demo-label">EDUCATIONAL DEMO</span></div>
+        <label for="messageInput">ENTER A MESSAGE</label>
+        <textarea id="messageInput" maxlength="120" placeholder="Type a short message...">HELLO WORLD</textarea>
+        <div class="demo-controls"><div><label for="shiftInput">SHIFT VALUE</label><input id="shiftInput" type="number" min="1" max="25" value="3"></div><div class="demo-buttons"><button class="button primary" id="encryptBtn">Encrypt ↗</button><button class="button secondary" id="decryptBtn">Decrypt ↙</button></div></div>
+        <div class="result-box"><div><span class="result-label">RESULT</span><button id="copyBtn" class="copy-btn">Copy</button></div><p id="resultText" aria-live="polite">KHOOR ZRUOG</p></div>
+        <p class="warning-note">⚠ This Caesar cipher is for learning only. It is not secure for protecting real information.</p>
+      </div>
+    </section>
+
+    <section class="section applications-section">
+      <div class="section-label">05 — IN THE REAL WORLD</div>
+      <div class="section-heading"><div><h2>Where are they <span class="gradient-text">used?</span></h2><p>Security technologies help protect everyday digital activities.</p></div><div class="section-number">05</div></div>
+      <div class="applications">
+        <article><span>🏦</span><h3>Online Banking</h3><p>Encryption helps protect data exchanged with banking services. Authentication helps verify account holders.</p></article>
+        <article><span>💬</span><h3>Messaging Apps</h3><p>Encryption can help keep message contents private while authentication helps protect accounts.</p></article>
+        <article><span>🛒</span><h3>Online Shopping</h3><p>Secure connections protect information in transit, while sign-in checks help manage account access.</p></article>
+        <article><span>☁️</span><h3>Cloud Services</h3><p>Encryption helps protect stored files, and authentication controls who can access them.</p></article>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="section-label">06 — CHECK YOUR KNOWLEDGE</div>
+      <div class="section-heading"><div><h2>Quick <span class="green-text">Quiz</span></h2><p>Test what you have learned.</p></div><div class="section-number">06</div></div>
+      <div class="quiz-card">
+        <div class="quiz-progress"><span id="questionCounter">QUESTION 1 OF 3</span><span id="scoreText">SCORE: 0</span></div>
+        <h3 id="questionText">What is the main purpose of encryption?</h3>
+        <div id="answers" class="answers"></div>
+        <div class="quiz-footer"><p id="feedback" aria-live="polite">Choose the best answer.</p><button id="nextQuestion" class="button primary" disabled>Next Question →</button></div>
+      </div>
+    </section>
+
+    <section class="section team-section" id="team">
+      <div class="section-label">07 — THE PEOPLE BEHIND THE PROJECT</div>
+      <div class="section-heading"><div><h2>Meet our <span class="gradient-text">Team</span></h2><p>Othman Ben Affan Language School</p></div><div class="section-number">07</div></div>
+      <div class="team-grid">
+        <div class="member"><span>HS</span><b>Hana Sherif</b><small>Team Member 01</small></div>
+        <div class="member"><span>KT</span><b>Karma Tamer</b><small>Team Member 02</small></div>
+        <div class="member"><span>HH</span><b>Hala Hany</b><small>Team Member 03</small></div>
+        <div class="member"><span>JE</span><b>Jana Ehab</b><small>Team Member 04</small></div>
+        <div class="member"><span>MA</span><b>Mariam Ahmed</b><small>Team Member 05</small></div>
+      </div>
+      <div class="conclusion"><span class="conclusion-icon">✦</span><div><h3>Conclusion</h3><p>Encryption protects information from being read by unauthorized people, while authentication verifies identity before access is granted. Together, they are essential parts of building safer digital experiences.</p></div></div>
+      <div class="references"><h3>Learning References</h3><p>Use these trusted resources to learn more and verify the concepts in this project:</p><a href="https://www.nist.gov/cryptography" target="_blank" rel="noopener">NIST — Cryptography ↗</a><a href="https://www.cisa.gov/secure-our-world" target="_blank" rel="noopener">CISA — Secure Our World ↗</a><a href="https://www.cloudflare.com/learning/ssl/what-is-encryption/" target="_blank" rel="noopener">Cloudflare — What is Encryption? ↗</a></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-icon">⌘</span> CYBER<span>LAB</span></a><p>ENCRYPTION & AUTHENTICATION · STUDENT PROJECT</p><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
